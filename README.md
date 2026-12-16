@@ -20,8 +20,16 @@ O script `RedAudit.py`:
 
 Com o Python 3 instalado, rode na pasta do projeto:
 
+No Linux ou macOS:
+
 ```bash
 python3 RedAudit.py
+```
+
+No Windows:
+
+```powershell
+python RedAudit.py
 ```
 
 ## Exemplo de saída
@@ -33,6 +41,8 @@ Usando o `auth.log` de exemplo deste repositório:
 ```
 
 Isso significa que o IP `192.168.1.50` teve 3 tentativas de login que falharam, enquanto o IP `203.0.113.8` teve 1.
+
+![Saída do RedAudit no terminal](saida-terminal.png)
 
 ## Arquivos
 
