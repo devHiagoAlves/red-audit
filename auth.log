@@ -1,0 +1,6 @@
+2026-12-16 07:10:01 Failed password for admin from 192.168.1.50
+2026-12-16 07:10:05 Accepted password for joao from 10.0.0.12
+2026-12-16 07:10:09 Failed password for root from 192.168.1.50
+2026-12-16 07:10:15 Failed password for user from 203.0.113.8
+2026-12-16 07:10:22 Accepted password for maria from 10.0.0.15
+2026-12-16 07:10:01 Failed password for admin from 192.168.1.50 port 54321 ssh2
